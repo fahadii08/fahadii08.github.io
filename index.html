@@ -8,7 +8,12 @@
     <meta name="description" content="I create digital experiences to promote products, services, and events.">
 
 	<!-- Preload large image -->
-	<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon.jpg">
+    <link rel="preload" href="assets/img/hero-image.jpg" as="image">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="assets/img/favicons/site.webmanifest">
 	<!-- Stylesheets -->
     <link rel="stylesheet" href="https://lunevedy.com/assets/2.0/css/lunevedy.min.css" />
     <link rel="stylesheet" href="assets/css/custom.css" />
@@ -16,7 +21,7 @@
 	<!-- Google Fonts -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!-- Font Awesome 6 icons. Delete if not using. -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 	
@@ -41,7 +46,7 @@
     <!-- menu and 'hero block' header -->
     <nav class="theme-light"><div class="container-menu">
         <a href="#" class="brand">
-            <img src="assets/img/logos.jpg" style="height: 40px; width: 200px;" alt="Sample website logo">
+            <img src="assets/img/logo.png" style="height: 40px; width: 200px;" alt="Fahad Khan">
         </a>
     
         <div class="container-menu-links">
@@ -77,7 +82,7 @@
     
             <div class="col-2 col-visual">
                 <figure>
-                    <img src="portfolio/fashion/assets/img/tee-shirts.jpg" alt="Placeholder image">
+                    <img src="assets/img/hero-image.jpg" width="900" height="900" alt="Starry night sky above a mountain valley">
                 </figure>
             </div>
     
@@ -149,7 +154,7 @@
 		<ul class="footer-links">
 			<li><a href="#">Home</a></li>
 			<li><a href="portfolio/index.html">Portfolio</a></li>
-			<li><a href="/portfolio/store/index.html">Store</a></li>
+			<li><a href="portfolio/store/index.html">Store</a></li>
             <li><a href="contact/index.html">Contact</a></li>
 		</ul>
 
@@ -177,7 +182,7 @@
             }
         },
         "content": {
-            "href": "fahadii08.github.io/privacy.html"
+            "href": "https://fahadii08.github.io/privacy.html"
         }
     });
     </script>

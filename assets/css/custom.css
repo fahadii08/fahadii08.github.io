@@ -106,4 +106,78 @@
     font-weight: 900;
     font-style: italic;
   }
-  
+
+:root {
+  --global-font: "Open Sans", sans-serif;
+  --heading-font: "Poppins", sans-serif;
+  --brand-navy: #082f49;
+  --brand-ink: #0f172a;
+  --brand-blue: #0369a1;
+  --brand-sky: #7dd3fc;
+  --brand-pale: #e0f2fe;
+  --brand-mist: #f0f9ff;
+}
+
+h1,
+h2,
+h3,
+h4 { font-family: var(--heading-font); }
+
+nav.theme-light,
+nav.theme-light ul.links-wrapper.active { background-color: var(--brand-pale); }
+nav.theme-light ul.links-wrapper li a:link,
+nav.theme-light ul.links-wrapper li a:visited { color: var(--brand-navy); }
+nav.theme-light ul.links-wrapper li a:focus,
+nav.theme-light ul.links-wrapper li a:hover,
+nav.theme-light ul.links-wrapper li a:active { color: var(--brand-blue); }
+nav.theme-light ul.links-wrapper li a.btn-solid:link,
+nav.theme-light ul.links-wrapper li a.btn-solid:visited { color: #fff; background-color: var(--brand-navy); border-color: var(--brand-navy); }
+nav.theme-light ul.links-wrapper li a.btn-solid:focus,
+nav.theme-light ul.links-wrapper li a.btn-solid:hover,
+nav.theme-light ul.links-wrapper li a.btn-solid:active { color: #fff; background-color: var(--brand-blue); border-color: var(--brand-blue); }
+
+header.theme-light { background-color: var(--brand-mist); }
+header.theme-light .badge { color: #fff; background-color: var(--brand-navy); }
+.theme-light h1,
+.theme-light h2 { color: var(--brand-navy); }
+.theme-light h3,
+.theme-light p,
+.theme-light li { color: var(--brand-ink); }
+.theme-light a:not(.btn):link,
+.theme-light a:not(.btn):visited { color: var(--brand-blue); }
+.theme-light a:not(.btn):focus,
+.theme-light a:not(.btn):hover,
+.theme-light a:not(.btn):active { color: var(--brand-navy); }
+
+.btn,
+.btn span,
+button,
+button span { font-family: var(--global-font); }
+.theme-light .btn-solid,
+.theme-light .btn-solid:link,
+.theme-light .btn-solid:visited { color: #fff; background-color: var(--brand-navy); border-color: var(--brand-navy); }
+.theme-light .btn-outline:link,
+.theme-light .btn-outline:visited { color: var(--brand-navy); border-color: var(--brand-navy); }
+.theme-light .btn-solid:focus,
+.theme-light .btn-solid:hover,
+.theme-light .btn-solid:active,
+.theme-light .btn-outline:focus,
+.theme-light .btn-outline:hover,
+.theme-light .btn-outline:active { color: #fff; background-color: var(--brand-blue); border-color: var(--brand-blue); }
+
+footer.theme-dark { background-color: var(--brand-navy); }
+footer.theme-dark ul.footer-links li a:link,
+footer.theme-dark ul.footer-links li a:visited,
+footer.theme-dark ul.footer-icons li a:link i,
+footer.theme-dark ul.footer-icons li a:visited i,
+footer.theme-dark p.privacy a:link,
+footer.theme-dark p.privacy a:visited { color: var(--brand-sky); }
+footer.theme-dark ul.footer-links li a:focus,
+footer.theme-dark ul.footer-links li a:hover,
+footer.theme-dark ul.footer-links li a:active,
+footer.theme-dark ul.footer-icons li a:focus i,
+footer.theme-dark ul.footer-icons li a:hover i,
+footer.theme-dark ul.footer-icons li a:active i,
+footer.theme-dark p.privacy a:focus,
+footer.theme-dark p.privacy a:hover,
+footer.theme-dark p.privacy a:active { color: #fff; }
